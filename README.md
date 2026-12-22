@@ -1,4 +1,4 @@
-### Hi, I'm Benni
+### Hi, my name is Benjamin
 
 I build tools for trading research and automation, mostly in Python and Node, and I use AI agents heavily, with tests and guardrails that decide when the work is done.
 
