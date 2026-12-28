@@ -1,11 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" alt="Benjamin Hammans. I build software that checks before it trusts. The chart shows my own backtest promising a profit that the live paper test did not confirm." width="100%">
+  <img src="header-light.svg" alt="Benjamin Hammans. I build software. Then I try to prove it wrong." width="100%">
 </picture>
 
 I'm finishing my computer science degree at the University of Hamburg. I connect AI models to real workflows and build the checks that catch them when they're wrong.
-
-**Open to full-time roles** in AI engineering, software testing or Bitcoin, from January 2027, in Vienna or remote.
 
 ## Projects
 
@@ -23,11 +21,11 @@ I'm finishing my computer science degree at the University of Hamburg. I connect
 
 ### [trading-backtest-engine](https://github.com/binyakil/trading-backtest-engine)
 
-**The problem:** my backtest promised a clear profit. The same strategy lost money in a live paper test.
+**The problem:** a trading backtest can look profitable because of trades no real bot could have made.
 
-**What I found:** the engine was buying at a price from before the signal existed. Once I fixed that, the profit was gone.
+**What I built:** a backtest engine with a reality check. It replays the market data my bot recorded and compares the result with the bot's own trade log.
 
-**The proof:** an automated test now compares the backtest with the bot's own trade log. The [full story](https://github.com/binyakil/trading-backtest-engine/blob/main/docs/forward-vs-backtest.md) includes my wrong turns.
+**The proof:** that comparison exposed a hidden error in my own engine, which was using prices from before the signal existed. Once I fixed it, none of the 216 settings I tested made a profit on that data. The comparison is now one of 15 automated tests, and the [full investigation](https://github.com/binyakil/trading-backtest-engine/blob/main/docs/forward-vs-backtest.md) shows how I ruled out the other explanations.
 
 `Python` `pandas` `Flask`
 
