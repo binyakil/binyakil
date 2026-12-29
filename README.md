@@ -3,7 +3,7 @@
   <img src="header-light.svg" alt="Benjamin Hammans. I build software. Then I make it prove itself." width="100%">
 </picture>
 
-I'm finishing my computer science degree at the University of Hamburg. I connect AI models to real workflows and build the checks that catch them when they're wrong.
+I connect AI models to real workflows and build the checks that catch them when they're wrong.
 
 ## Projects
 
