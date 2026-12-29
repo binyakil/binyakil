@@ -27,17 +27,27 @@
 
 `Python` `pandas` `Flask`
 
+### [digital-loyalty-card](https://github.com/binyakil/digital-loyalty-card)
+
+**The problem:** paper stamp cards get lost, and an app for every café is too much to ask.
+
+**What I built:** a prototype of a stamp card that needs no app, no account and no name. Staff scan it, and owners see their visits on a dashboard. Bookings are never overwritten, so every correction stays visible.
+
+**The proof:** 257 automated tests. In one of them, ten simultaneous scans give exactly one stamp. The [showcase](https://github.com/binyakil/digital-loyalty-card) has a short demo, the code is private.
+
+`TypeScript` `Hono` `PostgreSQL` `Drizzle`
+
 ## Background
 
 - **Work:** student software engineer at Lorenz Huber Software, March to December 2025. Node.js, React, PostgreSQL and GitLab CI/CD on a live product.
 - **Bachelor's thesis:** how people can verify payments themselves instead of trusting someone, using Bitcoin as the example.
 - **Languages:** German, English, Spanish, some Arabic.
 
-**How I work**
+## How I work
 
 AI agents write much of my code, and they work under a written standard of my own:
 
-- **"Done" is defined first:** Larger work starts with criteria someone else could check.
-- **Proof over promises:** A result counts when I can open it, rerun it or recalculate it.
+- **"Done" is defined first.** Larger work starts with criteria someone else could check.
+- **Proof over promises.** A result counts when I can open it, rerun it or recalculate it.
 - **Builders don't grade themselves.** Larger work is reviewed by an agent that had no part in it.
 - **Any risky steps stay with me.** Nothing gets published, paid for or irreversibly changed without my explicit yes.
