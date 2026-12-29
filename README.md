@@ -37,10 +37,10 @@
 
 AI agents write much of my code, and they work under a written standard of my own:
 
-"Done" is defined first: Larger work starts with criteria someone else could check.
+- **"Done" is defined first:** Larger work starts with criteria someone else could check.
 <br>
-Proof over promises: A result counts when I can open it, rerun it or recalculate it.
+- **Proof over promises:** A result counts when I can open it, rerun it or recalculate it.
 <br>
-Builders don't grade themselves. Larger work is reviewed by an agent that had no part in it.
+- **Builders don't grade themselves.** Larger work is reviewed by an agent that had no part in it.
 <br>
-The risky steps stay with me. Nothing gets published, paid for or irreversibly changed without my explicit yes.
+- **Any risky steps stay with me.** Nothing gets published, paid for or irreversibly changed without my explicit yes.
