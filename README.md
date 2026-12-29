@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" alt="Benjamin Hammans. I build software. Then I try to prove it wrong." width="100%">
+  <img src="header-light.svg" alt="Benjamin Hammans. I build software. Then I make it prove itself." width="100%">
 </picture>
 
 I'm finishing my computer science degree at the University of Hamburg. I connect AI models to real workflows and build the checks that catch them when they're wrong.
