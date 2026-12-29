@@ -3,15 +3,6 @@
   <img src="header-light.svg" alt="Benjamin Hammans. I build software. Then I make it prove itself." width="100%">
 </picture>
 
-**How I work**
-
-AI agents write much of my code, and they work under a written standard of my own:
-
-"Done" is defined first: Larger work starts with criteria someone else could check.
-Proof over promises: A result counts when I can open it, rerun it or recalculate it.
-Builders don't grade themselves. Larger work is reviewed by an agent that had no part in it.
-The risky steps stay with me. Nothing gets published, paid for or irreversibly changed without my explicit yes.
-
 ## Projects
 
 ### [secure-llm-ingestion](https://github.com/binyakil/secure-llm-ingestion)
@@ -41,3 +32,15 @@ The risky steps stay with me. Nothing gets published, paid for or irreversibly c
 - **Work:** student software engineer at Lorenz Huber Software, March to December 2025. Node.js, React, PostgreSQL and GitLab CI/CD on a live product.
 - **Bachelor's thesis, in progress:** how people can verify payments themselves instead of trusting someone, using Bitcoin as the example.
 - **Languages:** German, English, Spanish, some Arabic.
+
+**How I work**
+
+AI agents write much of my code, and they work under a written standard of my own:
+
+"Done" is defined first: Larger work starts with criteria someone else could check.
+<br>
+Proof over promises: A result counts when I can open it, rerun it or recalculate it.
+<br>
+Builders don't grade themselves. Larger work is reviewed by an agent that had no part in it.
+<br>
+The risky steps stay with me. Nothing gets published, paid for or irreversibly changed without my explicit yes.
